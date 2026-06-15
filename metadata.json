@@ -1,0 +1,6 @@
+{
+  "name": "The Tiebreaker",
+  "description": "An interactive decision-making assistant that runs structured pros & cons, SWOT analyses, and comparison tables, complete with an smart decision engine and interactive weights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
